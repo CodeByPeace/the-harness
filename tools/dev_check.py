@@ -112,6 +112,7 @@ AGENT_CONTRACT_TESTS: tuple[str, ...] = (
     "test_app_host_path_and_symlink_safety",
     "test_tree_git_option_injection",
     "test_windows_isolation_and_codex_mcp_approval",
+    "test_bt_skill_waiting_protocol",
 )
 
 WINDOWS_CORE_TESTS: tuple[str, ...] = (
